@@ -1,6 +1,5 @@
 nltk
 scikit-learn==1.10.0
-gensim
 pandas
 numpy
 matplotlib
