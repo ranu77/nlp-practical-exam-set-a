@@ -31,3 +31,12 @@ End-to-end Natural Language Processing project covering **Steps 1–7** of Pract
    streamlit run app.py
    ```
 
+## Results Summary Table
+| Step / Topic | Dataset | Key Technique | Key Result |
+| :--- | :--- | :--- | :--- |
+| Step 1: Preprocessing | SMS Spam (5,572) | RegEx, NLTK, WordNetLemmatizer | Cleaned text; clear ham/spam length & top-word separation (`outputs/step1_*.png`) |
+| Step 2: Feature Extraction | Tiny 4-doc + SMS | BoW, TF-IDF, N-Grams | Generated count, TF-IDF, and n-gram feature matrices |
+| Step 3: Word2Vec | IMDb 5,000 sample | CBoW & Skip-gram | PCA shows clear positive vs. negative word clustering (`outputs/step3_word2vec_pca.png`) |
+| Step 4: Classification | IMDb 5,000 sample | Logistic Regression Pipeline | Best: TF-IDF (1,2) — **86.6%** acc (TN: 422, FP: 78, FN: 56, TP: 444) |
+| Step 5: Approaches & POS | IMDb 1,000 test | Heuristic, VADER, ML, `pos_tag` | Top adjectives plotted for pos/neg reviews (`outputs/step5_top_adjectives.png`) |
+| Step 6: Streamlit App | `sentiment_pipeline.pkl` | Streamlit + joblib | Live at `nlp-practical-exam-set-a.streamlit.app` |
